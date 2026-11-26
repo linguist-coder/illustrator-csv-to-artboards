@@ -3,6 +3,7 @@
 An ExtendScript for Adobe Illustrator that makes one artboard per CSV row from the artwork on artboard 1. Objects named after a CSV column get the cell value: text objects get it as their text, and paths or compound paths get it as their fill when the cell is a hex color such as `#C8742B`. In my test, Illustrator's Variables panel imported the color column as text and offered no way to set a fill from it, and it shows one row at a time on the same artboard.
 
 - Written guide: https://www.linguist-coder.com/2026/11/illustrator-csv-to-artboards.html
+- Video: https://youtu.be/XYZWR6kJewk
 
 ## Install
 
