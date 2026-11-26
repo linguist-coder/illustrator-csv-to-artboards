@@ -1,0 +1,49 @@
+PASS T1  abs=7 name4=Red Valley price=$26.00 color=A33A2E log=Created 6 artboards.
+Columns with no matching object: Roast, Weight
+PASS T1b template untouched  name0={Name}
+PASS T1c layout  ab1=0,300,240,0 ab2=280,300,520,0
+PASS T1d fixed text copied  fixed=1 items=6
+PASS T2  name=The "Big" One origin=Rio, Brazil price=$1,200.00 log=Created 2 artboards.
+PASS T2b line break in cell  origin=Line one\nLine two
+PASS T3  name=67.97.102.233.32.67.114.232.109.101 ab=67.97.102.233.32.67.114.232.109.101 log=Created 1 artboard.
+PASS T4 refuses non-UTF-8  abs=1 log=The file has characters that are not UTF-8.
+Save it as "CSV UTF-8" and run again.
+PASS T5 unmatched column  Created 2 artboards.
+Columns with no matching object: Weight
+
+2 problems:
+Row 2, Color: "red" is not a #RRGGBB color.
+Row 3 has 3 cells; the header has 5.
+PASS T6 bad color  
+PASS T7 short row  
+PASS T6b bad color leaves fill  fill=888888
+PASS T8 all objects with the name  count=2
+PASS T9 empty template  Artboard 1 is empty. Draw the template there first.
+PASS T10 artboard limit  This would need 1001 artboards. Illustrator allows 1000.
+Split the CSV and run again.
+PASS T11 canvas, nothing changed  abs=1 items=6 log=The artboards for 30 rows do not fit on the canvas.
+Nothing was changed. Use a smaller template, or split the CSV.
+PASS T12 CMYK  fill=C67M22Y0K44 log=Created 6 artboards.
+Columns with no matching object: Roast, Weight
+PASS T13 locked background copied  totalBg=7 bottom=bg log=Created 6 artboards.
+Columns with no matching object: Roast, Weight
+PASS T14 hidden object copied, stays hidden  Origin=14 hidden=7 log=Created 6 artboards.
+Columns with no matching object: Roast, Weight
+PASS T18 refuses a second run  abs=7 log=This document has 7 artboards. Run the script on a document
+that has only the template artboard (for example, a copy saved before the last run).
+PASS T19 space in column name  abs=3 got=Morning Ridge|Night Harbor|{Name} log=Created 2 artboards.
+PASS T20 artwork in the grid area  abs=1 items=7/7 log=There is artwork to the right of or below artboard 1, where the new artboards go.
+Nothing was changed. Move that artwork away and run again.
+PASS T21 group color skips text  keep=7 hexes=0 coloredRedValley=1 log=Created 6 artboards.
+Columns with no matching object: Roast, Weight
+PASS T22 blank column name  Column 2 has no name in the first row.
+Give every column a name and run again.
+PASS T23 duplicate column name  Two columns are named "Name" (columns 1 and 3).
+Rename one and run again.
+PASS T24 all-blank header refused  abs=1 log=Column 1 has no name in the first row.
+Give every column a name and run again.
+PASS T15 locked/hidden layers  p15=1 locked=true vis=false log=Created 6 artboards.
+Columns with no matching object: Roast, Weight
+PASS T16 outside object ignored  spare16=1 abs=7 log=Created 6 artboards.
+Columns with no matching object: Roast, Weight
+PASS T17 exported  
